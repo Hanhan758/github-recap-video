@@ -1,0 +1,116 @@
+{
+  "year": 2025,
+  "as_of": "2025-12-31",
+  "title": "项目年报",
+  "account": "demo-lab",
+  "calendar_note": "演示数据，按日期汇总公开活动",
+  "daily": {
+    "2025-01-14": 6,
+    "2025-02-04": 7,
+    "2025-02-05": 6,
+    "2025-03-26": 8,
+    "2025-04-18": 9,
+    "2025-05-06": 5,
+    "2025-06-01": 7,
+    "2025-06-02": 6,
+    "2025-07-03": 12,
+    "2025-07-19": 9,
+    "2025-08-10": 17,
+    "2025-09-12": 18,
+    "2025-09-13": 7,
+    "2025-10-06": 14,
+    "2025-11-21": 16,
+    "2025-11-22": 2,
+    "2025-11-23": 5,
+    "2025-12-08": 20,
+    "2025-12-09": 13,
+    "2025-12-10": 4,
+    "2025-12-11": 8,
+    "2025-12-12": 7
+  },
+  "metrics": {
+    "commits": 171,
+    "prs": 16,
+    "issues": 9,
+    "reviews": 6,
+    "created": 4
+  },
+  "repositories": [
+    {
+      "name": "demo-lab/pocket",
+      "visibility": "public",
+      "stars": 32,
+      "forks": 7
+    },
+    {
+      "name": "demo-lab/sound",
+      "visibility": "public",
+      "stars": 26,
+      "forks": 4
+    },
+    {
+      "name": "demo-lab/atlas",
+      "visibility": "public",
+      "stars": 18,
+      "forks": 3
+    },
+    {
+      "name": "demo-lab/orchard",
+      "visibility": "public",
+      "stars": 12,
+      "forks": 1
+    }
+  ],
+  "languages": {
+    "TypeScript": 38,
+    "Python": 29,
+    "Rust": 18,
+    "CSS": 15
+  },
+  "language_source": "虚构示例 · 代码字节数占比",
+  "projects": [
+    {
+      "name": "口袋看板",
+      "repo": "demo-lab/pocket",
+      "visibility": "public",
+      "scene": "board",
+      "summary": "把今日任务排进一块看板，完成一项就勾掉一项。"
+    },
+    {
+      "name": "知识图谱",
+      "repo": "demo-lab/atlas",
+      "visibility": "public",
+      "scene": "graph",
+      "summary": "从一条笔记出发，沿着连线找到相关资料。"
+    },
+    {
+      "name": "声音日记",
+      "repo": "demo-lab/sound",
+      "visibility": "public",
+      "scene": "voice",
+      "summary": "用波形标记一天中值得回听的瞬间。"
+    },
+    {
+      "name": "存储分析",
+      "repo": "demo-lab/orchard",
+      "visibility": "public",
+      "scene": "storage",
+      "summary": "对照空间占比，找出增长最快的目录。"
+    },
+    {
+      "name": "协作工坊",
+      "repo": "sample-team/workshop",
+      "visibility": "public",
+      "scene": "code",
+      "summary": "参与分支评审，跟进修改，直到变更合并。"
+    },
+    {
+      "name": "词卡练习",
+      "repo": "sample-team/words",
+      "visibility": "public",
+      "scene": "words",
+      "summary": "查阅释义，再挑一个例句练习。"
+    }
+  ],
+  "calendar_kind": "public_events"
+}
